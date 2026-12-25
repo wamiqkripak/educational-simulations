@@ -1,0 +1,12 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#0b1a2b;color:#fff;font-family:Arial,sans-serif}
+canvas{display:block}
+/* every size in vw: the picture is the same at 360 and at 1080 wide */
+#cap{position:fixed;left:50%;top:66%;width:84vw;transform:translate(-50%,-50%);text-align:center;font-weight:900;font-size:8.6vw;line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+#cap span{-webkit-text-stroke:1.5vw #0a1420;paint-order:stroke fill;display:inline-block;margin:0 .1em}
+#cap .on{color:var(--accent,#ffd23e)}
+.big{font-family:Impact,Arial,sans-serif;font-weight:400;letter-spacing:0;line-height:1}
+.hud{position:fixed;top:8.6vw;text-shadow:0 .4vw 2.4vw rgb(0 15 30/.6)}
+.hud small{display:block;font:800 3.3vw/1.2 Arial,sans-serif;letter-spacing:.04em}
+.hud b{display:block;font:400 14vw/1.02 Impact,Arial,sans-serif;transform-origin:inherit}
+.l{left:5.5vw;transform-origin:left top}.r{right:5.5vw;text-align:right;transform-origin:right top}
+.tag{position:absolute;left:0;top:0;font:800 4.4vw/1 Arial,sans-serif;background:#0a1420;padding:1.5vw 2.6vw;border-radius:1.8vw;white-space:nowrap;opacity:0}
